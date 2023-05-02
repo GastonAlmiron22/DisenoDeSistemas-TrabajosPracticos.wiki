@@ -1,1 +1,1 @@
-Welcome to the DisenoDeSistemas-GuiaTuristico wiki!
+En las siguientes secciones encontrara la documentacion desarrollada a lo largo del TP de Guias turisticos!.
