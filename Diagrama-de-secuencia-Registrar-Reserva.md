@@ -1,21 +1,3 @@
-Usuario->IU: IngresarCorreo
-
-IU->Controller: EnviarCorreo
-
-Controller-->Persistencia: VerificarCorreo
-
-Controller-->IU:PedirContraseña
-
-Usuario->IU:IngresarContraseña
-
-IU->Controller:EnviarContraseña
-
-Controller-->Persistencia:BuscarContraseña
-
-Persistencia-->Controller: Contraseña
-
-Controller->Controller:ValidarContraseña
-
 Usuario->IU:SeleccionarServicio
 
 IU->Controller: EnviarServicio
