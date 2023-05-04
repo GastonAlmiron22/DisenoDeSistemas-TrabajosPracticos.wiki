@@ -1,15 +1,15 @@
-Guia->UI:correo electronico
+Usuario->UI:correo electronico
 
 UI->Controller: VerificarCorreoElectronico(correo electronico)
 
-Controller->Persistencia: VerificarCorreoElectronico(correo electronico)
+Controller->Repositorio: VerificarCorreoElectronico(correo electronico)
 
-Controller<--Persistencia: Correo electrónico existe (o no)
+Controller<--Repositorio: Correo electrónico existe (o no)
 
-Guia->UI: Contraseña
+Usuario->UI: Contraseña
 
 UI->Controller: VerificarContraseña(correo electronico, Contraseña)
 
-Controller->Persistencia:BuscarContraseña(EMail)
+Controller->Repositorio:BuscarContraseña(EMail)
 
-Controller<--Persistencia:Contraseña
+Controller<--Repositorio:Contraseña
