@@ -1,27 +1,29 @@
-Usuario->UI:correo electronico
+title Identificar Usuario
 
-UI->Controller: VerificarCorreoElectronico(correo electronico)
+Usuario->UI:emal
 
-Controller->Repositorio: VerificarCorreoElectronico(correo electronico)
+UI->Controller:getUser(email)
 
-Controller<--Repositorio: Correo electrónico existe (o no)
+Controller->Repositorio:getUser(email)
 
-alt Correo no valido
-UI <-- Controller: Mensaje de error
-
+alt
+Controller-->UI: errorMessage
+UI->UI: goToRegister()
 else
-UI <-- Controller: siguiente pantalla
+Controller-->UI: successMessage
 
-Usuario->UI: Contraseña
 
-UI->Controller: VerificarContraseña(correo electronico, Contraseña)
+Usuario->UI:password
 
-Controller->Repositorio:BuscarContraseña(Email)
+UI->Controller:validatePassword(password)
 
-Controller<--Repositorio:Contraseña
+Controller->Repositorio:getPassword(email)
 
-alt Correo no valido
-UI <-- Controller: Mensaje de error
+Controller ->Controller: validatePassword(email,password)
 
+alt
+Controller-->UI: errorMessage
 else
-UI <-- Controller: pantalla inicio(tipo de usuario)
+Controller-->UI: successMessage
+UI->UI: goToHome(user)
+
