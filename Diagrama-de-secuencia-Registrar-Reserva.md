@@ -1,31 +1,40 @@
-Usuario->IU:SeleccionarServicio
+title Registrar Reserva
 
-IU->Controller: EnviarServicio
+Usuario->IU:selectService
 
-Controller-->Persistencia:VerificarServicio
+IU->Controller:getTopServices()
 
-Controller-->IU: PedirDatos
+Controller->Persistencia:getTopServices()
 
-Usuario->IU:IngresarDatos
+Usuario->IU:serviceType,date,numberOfPeople
 
-IU->Controller: EnviarDatos
+IU->Controller:getServiceList(serviceType, date,numberOfPeople)
 
-Controller-->Persistencia: VerificarDisponibilidad
+Controller->Persistencia:getServices(serviceType, date,numberOfPeople)
 
-Controller->Persistencia: RegistrarReserva
+Usuario -> IU: reserveService()
 
-Controller->Controller: CalcularSeña
+IU->Controller: getUser()
+
+alt 
+IU->IU: logUser()
+
+alt 
+IU->IU: RegisterUser()
+
+Controller->Controller: calculateCashAdvance()
+
+Controller->Persistencia:createReserve(Reserve)
+
+IU->IU:goToInfoReserve.
+
+
+
 
 Controller->IU: EnviarSeña
-
 Usuario->IU:PagarSeña
-
 IU->Controller:EnviarPagoSeña
-
 Controller-->GatewayPago: VerificarPagoSeña
-
 GatewayPago->Controller: VerificaciónPago
-
 Controller->Persistencia: RegistrarPagoSeña
-
 Controller->Persistencia:ConfirmarReserva
