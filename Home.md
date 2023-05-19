@@ -1,1 +1,1 @@
-En las siguientes secciones encontrara la documentacion desarrollada a lo largo del TP de Guias turisticos!.
+En las siguientes secciones encontrara la documentacion desarrollada a lo largo de la materia.
