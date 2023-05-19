@@ -1,1 +1,1 @@
-En las siguientes secciones encontrara la documentacion desarrollada a lo largo de la materia.
+En las siguientes secciones encontrara la documentacion desarrollada de los TPs a lo largo de la materia.
