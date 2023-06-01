@@ -1,1 +1,3 @@
-[DSI-TP1 (1).pdf](https://github.com/GastonAlmiron22/DisenoDeSistemas-TrabajosPracticos/files/11630072/DSI-TP1.1.pdf)
+
+Trabajo practico 1:
+https://drive.google.com/file/d/1qxXh9aG2zk5teyGrKvy72swJN1eIJSHC/view?usp=drive_link
